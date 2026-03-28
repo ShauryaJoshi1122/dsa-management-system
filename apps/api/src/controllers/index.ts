@@ -1,0 +1,9 @@
+export { AuthController } from './auth.controller';
+export { UserController } from './user.controller';
+export { InstitutionController } from './institution.controller';
+export { ProductController } from './product.controller';
+export { LeadController } from './lead.controller';
+export { ApplicationController } from './application.controller';
+export { CommissionController } from './commission.controller';
+export { DashboardController } from './dashboard.controller';
+export { ActivityController } from './activity.controller';

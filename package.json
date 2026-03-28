@@ -1,0 +1,18 @@
+{
+  "name": "dsa-management-system",
+  "version": "1.0.0",
+  "description": "Corporate Sourcing Channel (DSA) Management System for Financial Institutions",
+  "private": true,
+  "scripts": {
+    "install:all": "cd apps/api && npm install && cd ../web && npm install",
+    "dev:api": "cd apps/api && npm run dev",
+    "dev:web": "cd apps/web && npm run dev",
+    "build:api": "cd apps/api && npm run build",
+    "build:web": "cd apps/web && npm run build",
+    "start:api": "cd apps/api && npm start",
+    "seed": "cd apps/api && npm run seed"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  }
+}
